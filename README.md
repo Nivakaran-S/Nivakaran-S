@@ -204,12 +204,14 @@ Applied AI teams building things that reach real users, open source projects in 
 </h2>
 
 <!-- ACTIVITY:START -->
+- 25 Dec 2026, starred **Hotel-Reservation**
+- 25 Dec 2026, starred **Smart-Manufacturing-Prediction**
 - 23 Dec 2026, pushed 1 commit to **Adagard**
 - 15 Dec 2026, pushed 1 commit to **Adagard**
 - 13 Dec 2026, pushed 2 commits to **Adagard**
-- 25 Nov 2026, pushed 6 commits to **portfolio-latest**
+- 25 Nov 2026, pushed 5 commits to **portfolio-latest**
 
-<sub>Updated 25 Dec 2026, 18:13 (Asia/Colombo).</sub>
+<sub>Updated 26 Dec 2026, 03:44 (Asia/Colombo).</sub>
 <!-- ACTIVITY:END -->
 
 <h2>
