@@ -10,14 +10,6 @@ dist/
 *.pem
 *.key
 
-# ---- python (update_readme.py) ------------------------------------------
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.mypy_cache/
-.ruff_cache/
-
 # ---- node (only if you add JS tooling later) ----------------------------
 node_modules/
 npm-debug.log*
